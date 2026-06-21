@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Арнольд Рубен</title>
+  <style>
+     body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                        url("https://i.pinimg.com/1200x/70/68/32/706832b6a11e68b691a485988fee8a32.jpg");
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      line-height: 1.6;
+      color: #000000;
+    }
+header {
+    background-image: url("баннер.png");
+    background-repeat: no-repeat;
+    background-color: #000000;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1179 / 374;
+    background-size: cover;
+    background-position: center;
+}
+
+@media (min-width: 1024px) {
+    header {
+        height: 190px;
+        aspect-ratio: auto;
+        background-position: left center;
+        background-size: contain;
+    }
+}
+
+
+
+    
+    h1 {
+      margin: 0;
+    }
+    
+    
+    nav {
+      display: flex;
+      justify-content: flex-start; 
+      background-color: #000000;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      overflow-x: auto; 
+      white-space: nowrap; 
+      -webkit-overflow-scrolling: touch; 
+    }
+
+    
+    nav::-webkit-scrollbar {
+      height: 4px;
+    }
+    nav::-webkit-scrollbar-thumb {
+      background: #262626;
+      border-radius: 10px;
+    }
+
+    nav button {
+      flex-shrink: 0; 
+      background: linear-gradient(to bottom, #000000 50%, #242424 50%);
+      background-size: 100% 200%;
+      background-position: top;
+      color: rgb(255, 255, 255);
+      border: none;
+      padding: 14px 25px;
+      cursor: pointer;
+      font-size: 14px;
+      position: relative;
+      overflow: hidden;
+      transition: background-position 0.3s ease, color 0.3s ease, transform 0.1s ease;
+    }
+    
+    nav button:hover {
+      background-position: bottom;
+      color: #00a2ff;
+    }
+
+    nav button:active {
+      transform: scale(0.95);
+    }
+
+    nav button::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      width: 0;
+      height: 3px;
+      background-color: rgb(192, 216, 244);
+      transition: width 0.3s ease, left 0.3s ease;
+    }
+    
+    nav button:hover::after, nav button.active::after {
+      width: 100%;
+      left: 0;
+    }
+
+    nav button.active {
+      background: #555;
+      color: #a0a0a0;
+    }
+
+    section {
+      display: none;
+      padding: 20px;
+      max-width: 800px;
+      margin: 30px auto;
+      background-color: rgba(255, 255, 255, 0.92);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+      border-radius: 12px;
+    }
+    
+    section.active {
+      display: block;
+      animation: slideFadeIn 0.5s ease-out forwards;
+    }
+    
+    .dish {
+      margin-bottom: 10px;
+      text-align: center;
+    }
+    .dish img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .dish a:hover img {
+      transform: scale(1.03);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+    h2{
+    color: #000;
+}
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #000000;
+      color: rgb(255, 255, 255);
+      margin-top: 40px;
+    }
+
+    .burger, .steak, .rebri {
+      font-size: 40px;
+      text-align: center;
+      margin-top: 10px;
+      margin-bottom: 15px;
+      color: #000000;
+    }
+    
+    @keyframes slideFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .responsive-video {
+  max-width: 100%; 
+  height: auto;    
+  display: block;
+  margin: 0 auto;
+} 
+  </style>
+</head>
+<body>
+  
+<header>
+
+</header>
+<nav>
+<button class="menu" type="button" onclick="window.location.href='чизкейк.html'"><b>К чизкейку</b></button>
+
+  <button class="menu" type="button" onclick="window.location.href='index.html'"><b>К блюдам</b></button>
+</nav>
+
+
+
+</section>
+<section id="dish1" class="active">
+  <h2 class="burger">
+  Арнольд Рубен
+  </h2>
+  <div class="dish">
+    <img src="https://restaurant-ingthroughhistory.com/wp-content/uploads/2012/03/arnoldreuben1946.jpg" alt="арнолд">
+    <h2>кто он?</h2>
+    <p>Это легендарный американский ресторатор немецко-еврейского происхождения, который фактически создал культуру культовых ночных ресторанов Нью-Йорка и подарил миру чизкейк в его современном виде.</p>
+    <h2>Изобретатель культового сэндвича</h2>
+    <p>Помимо чизкейка, Арнольд случайно придумал знаменитый «Сэндвич Рубен» (Reuben sandwich). Поздней ночью в 1914 году он собрал для голодной актрисы огромный бутерброд из ржаного хлеба, солонины, швейцарского сыра и квашеной капусты. Блюдо мгновенно стало американским хитом.</p>
+    <h2>Создание чизкейка «Нью-Йорк»</h2>
+    <p>В 1929 году Рубен попробовал в гостях творожный пирог. Вкус ему понравился, но текстура показалась слишком сухой и рыхлой. Вернувшись на ресторанную кухню, он убрал из рецепта обычный творог и заменил его жирным сливочным сыром, добавив яйца и сливки. Так родился плотный и нежный New York Cheesecake.</p>
+
+
+
+
+
+
+  
+</section>
+
+
+<script>
+  
+  function showSection(id, btnElement) {
+    // Переключение секций
+    const sections = document.querySelectorAll('section');
+    sections.forEach(section => {
+      section.classList.remove('active');
+      if (section.id === id) {
+        section.classList.add('active');
+      }
+    });
+    
+    // Переключение кнопок
+    const buttons = document.querySelectorAll('nav button');
+    buttons.forEach(button => button.classList.remove('active'));
+    
+    if(btnElement) {
+      btnElement.classList.add('active');
+      // Авто-скролл кнопки в центр при нажатии
+      btnElement.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+    }
+  }
+
+</script>
+<footer>
+  &copy; <span id="year"></span> gromoWW
+</footer>
+</body>
+</html>

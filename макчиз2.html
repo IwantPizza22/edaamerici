@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kraft Foods</title>
+  <style>
+     body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                        url("https://i.pinimg.com/1200x/70/68/32/706832b6a11e68b691a485988fee8a32.jpg");
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      line-height: 1.6;
+      color: #000000;
+    }
+header {
+    background-image: url("баннер.png");
+    background-repeat: no-repeat;
+    background-color: #000000;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1179 / 374;
+    background-size: cover;
+    background-position: center;
+}
+
+@media (min-width: 1024px) {
+    header {
+        height: 190px;
+        aspect-ratio: auto;
+        background-position: left center;
+        background-size: contain;
+    }
+}
+
+
+
+    
+    h1 {
+      margin: 0;
+    }
+    
+    
+    nav {
+      display: flex;
+      justify-content: flex-start; 
+      background-color: #000000;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      overflow-x: auto; 
+      white-space: nowrap; 
+      -webkit-overflow-scrolling: touch; 
+    }
+
+    
+    nav::-webkit-scrollbar {
+      height: 4px;
+    }
+    nav::-webkit-scrollbar-thumb {
+      background: #262626;
+      border-radius: 10px;
+    }
+
+    nav button {
+      flex-shrink: 0; 
+      background: linear-gradient(to bottom, #000000 50%, #242424 50%);
+      background-size: 100% 200%;
+      background-position: top;
+      color: rgb(255, 255, 255);
+      border: none;
+      padding: 14px 25px;
+      cursor: pointer;
+      font-size: 14px;
+      position: relative;
+      overflow: hidden;
+      transition: background-position 0.3s ease, color 0.3s ease, transform 0.1s ease;
+    }
+    
+    nav button:hover {
+      background-position: bottom;
+      color: #00a2ff;
+    }
+
+    nav button:active {
+      transform: scale(0.95);
+    }
+
+    nav button::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      width: 0;
+      height: 3px;
+      background-color: rgb(192, 216, 244);
+      transition: width 0.3s ease, left 0.3s ease;
+    }
+    
+    nav button:hover::after, nav button.active::after {
+      width: 100%;
+      left: 0;
+    }
+
+    nav button.active {
+      background: #555;
+      color: #a0a0a0;
+    }
+
+    section {
+      display: none;
+      padding: 20px;
+      max-width: 800px;
+      margin: 30px auto;
+      background-color: rgba(255, 255, 255, 0.92);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+      border-radius: 12px;
+    }
+    
+    section.active {
+      display: block;
+      animation: slideFadeIn 0.5s ease-out forwards;
+    }
+    
+    .dish {
+      margin-bottom: 10px;
+      text-align: center;
+    }
+    .dish img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .dish a:hover img {
+      transform: scale(1.03);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+    h2{
+    color: #000;
+}
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #000000;
+      color: rgb(255, 255, 255);
+      margin-top: 40px;
+    }
+
+    .burger, .steak, .rebri {
+      font-size: 40px;
+      text-align: center;
+      margin-top: 10px;
+      margin-bottom: 15px;
+      color: #000000;
+    }
+    
+    @keyframes slideFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .responsive-video {
+  max-width: 100%; 
+  height: auto;    
+  display: block;
+  margin: 0 auto;
+} 
+  </style>
+</head>
+<body>
+  
+<header>
+
+</header>
+
+<nav>
+<button class="menu" type="button" onclick="window.location.href='макчиз.html'"><b>К Мак энд чиз</b></button>
+
+  <button class="menu" type="button" onclick="window.location.href='index.html'"><b>К блюдам</b></button>
+</nav>
+
+
+</section>
+<section id="dish1" class="active">
+  <h2 class="burger">
+    Kraft Foods
+  </h2>
+  <div class="dish">
+    <img src="https://www.thestreet.com/.image/w_1200,h_675,g_auto,c_fill/MTY4NjUwNzMzNjc4NzY1OTc1/krafts-unliever-bid-is-a-bullish-growth-play-just-not-in-the-u-s.png" alt="">
+  <h2>История Kraft Foods</h2>
+  <p><b>это идеальный пример того, как обычный разносчик сыра благодаря упорству, инновациям и маркетингу построил огромную империю, которая буквально изменила культуру питания всей Америки.</b></p>
+  <h2>С чего всё началось</h2>
+  <p><b>В 1903 году</b> парень по имени Джеймс Крафт приехал в Чикаго с 65 долларами в кармане. У него была простая, но тяжелая бизнес-идея: он арендовал лошадь с повозкой, закупал сыр на оптовом рынке и рано утром развозил его по мелким местным магазинам.</p>
+<p>В те времена это была адская работа. Холодильников не существовало, сыр быстро портился, и магазины не хотели брать его большими партиями. Крафт взял на себя весь риск порчи товара. Бизнес шел тяжело, но Джеймс заметил главную боль рынка <b>— сыру нужна была долгая жизнь.</b></p>
+<h2>Плавленый сыр в банке</h2>
+<p><b>В 1914 году</b> Джеймс вместе со своими братьями открыл первую собственную фабрику. Крафт начал экспериментировать с пастеризацией сыра. Он догадался нагревать сыр, постоянно его помешивая, чтобы убить бактерии и остановить процесс созревания.</p>
+<p>Так Крафт изобрёл и запатентовал плавленый сыр.</p>
+<p>Этот сыр мог храниться месяцами без всяких холодильников.</p><p>Он идеально резался и не засыхал коркой.</p><p>Продукт упаковывали в жестяные банки.</p>
+<h2>интересный факт</h2>
+<p><b>Во время Первой мировой войны</b> правительство США скупило миллионы банок сыра Крафта для пайков своим солдатам. Это принесло компании огромные деньги и сделало бренд Kraft известным по всей стране.</p>
+<h2>депрессия и гениальный маркетинг</h2>
+<p><b>В 1930-х годах</b>, когда у американцев не было денег, Kraft Foods сделала ставку на ультрадешевые продукты, которые давали максимум калорий.</p>
+<p><b>В 1933 году</b> они выпускают Miracle Whip — дешевую альтернативу майонезу, которая мгновенно становится хитом для бедных семей.</p>
+<p><b>1937 году</b> они создают тот самый Kraft Macaroni & Cheese (макароны с порошковым сыром в коробке). Продукт продавался под лозунгом: «Сытный обед на четырех человек за 9 минут и 19 центов». Он спас миллионы семей от голода во время экономического кризиса.</p>
+<h2>Эпоха ТВ-шоу и поп-культуры</h2>
+<p>Крафт одни из первых поняли силу рекламы. В 1940-х и 50-х годах они спонсировали одно из самых первых и популярных телешоу в США — Kraft Television Theatre. Прямо посреди сериала диктор показывал, как с помощью сыра Kraft за пару минут приготовить красивую запеканку. Это полностью изменило культуру американских хозяек — они массово перешли на полуфабрикаты.</p>
+
+  </div>
+</section>
+<script>
+  
+  function showSection(id, btnElement) {
+    // Переключение секций
+    const sections = document.querySelectorAll('section');
+    sections.forEach(section => {
+      section.classList.remove('active');
+      if (section.id === id) {
+        section.classList.add('active');
+      }
+    });
+    
+    // Переключение кнопок
+    const buttons = document.querySelectorAll('nav button');
+    buttons.forEach(button => button.classList.remove('active'));
+    
+    if(btnElement) {
+      btnElement.classList.add('active');
+      // Авто-скролл кнопки в центр при нажатии
+      btnElement.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+    }
+  }
+
+</script>
+<footer>
+  &copy; <span id="year"></span> gromoWW
+</footer>
+</body>
+</html>

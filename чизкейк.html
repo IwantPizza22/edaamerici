@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Чизкейк «Нью-Йорк»</title>
+  <style>
+     body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                        url("https://i.pinimg.com/1200x/70/68/32/706832b6a11e68b691a485988fee8a32.jpg");
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      line-height: 1.6;
+      color: #000000;
+    }
+header {
+    background-image: url("банКЕЙК.png");
+    background-repeat: no-repeat;
+    background-color: #000000;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1179 / 374;
+    background-size: cover;
+    background-position: center;
+}
+
+@media (min-width: 1024px) {
+    header {
+        height: 190px;
+        aspect-ratio: auto;
+        background-position: left center;
+        background-size: contain;
+    }
+}
+
+
+
+    
+    h1 {
+      margin: 0;
+    }
+    
+    
+    nav {
+      display: flex;
+      justify-content: flex-start; 
+      background-color: #000000;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      overflow-x: auto; 
+      white-space: nowrap; 
+      -webkit-overflow-scrolling: touch; 
+    }
+
+    
+    nav::-webkit-scrollbar {
+      height: 4px;
+    }
+    nav::-webkit-scrollbar-thumb {
+      background: #262626;
+      border-radius: 10px;
+    }
+
+    nav button {
+      flex-shrink: 0; 
+      background: linear-gradient(to bottom, #000000 50%, #242424 50%);
+      background-size: 100% 200%;
+      background-position: top;
+      color: rgb(255, 255, 255);
+      border: none;
+      padding: 14px 25px;
+      cursor: pointer;
+      font-size: 14px;
+      position: relative;
+      overflow: hidden;
+      transition: background-position 0.3s ease, color 0.3s ease, transform 0.1s ease;
+    }
+    
+    nav button:hover {
+      background-position: bottom;
+      color: #00a2ff;
+    }
+
+    nav button:active {
+      transform: scale(0.95);
+    }
+
+    nav button::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      width: 0;
+      height: 3px;
+      background-color: rgb(192, 216, 244);
+      transition: width 0.3s ease, left 0.3s ease;
+    }
+    
+    nav button:hover::after, nav button.active::after {
+      width: 100%;
+      left: 0;
+    }
+
+    nav button.active {
+      background: #555;
+      color: #a0a0a0;
+    }
+
+    section {
+      display: none;
+      padding: 20px;
+      max-width: 800px;
+      margin: 30px auto;
+      background-color: rgba(255, 255, 255, 0.92);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+      border-radius: 12px;
+    }
+    
+    section.active {
+      display: block;
+      animation: slideFadeIn 0.5s ease-out forwards;
+    }
+    
+    .dish {
+      margin-bottom: 10px;
+      text-align: center;
+    }
+    .dish img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .dish a:hover img {
+      transform: scale(1.03);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+    h2{
+    color: #000;
+}
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #000000;
+      color: rgb(255, 255, 255);
+      margin-top: 40px;
+    }
+
+    .burger, .steak, .rebri {
+      font-size: 40px;
+      text-align: center;
+      margin-top: 10px;
+      margin-bottom: 15px;
+      color: #000000;
+    }
+    
+    @keyframes slideFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .responsive-video {
+  max-width: 100%; 
+  height: auto;    
+  display: block;
+  margin: 0 auto;
+} 
+  </style>
+</head>
+<body>
+  
+<header>
+
+</header>
+<nav>
+<button onclick="showSection('dish1',this)" class="active"><b>Состав</b></button>
+  <button onclick="showSection('dish2', this)"><b>История</b></button>
+  <button onclick="showSection('dish3', this)"><b>Виды</b></button>
+  <button onclick="showSection('dish4', this)"><b>Интересные факты</b></button>
+  <button class="menu" type="button" onclick="window.location.href='index.html'"><b>К блюдам</b></button>
+</nav>
+
+
+
+</section>
+<section id="dish1" class="active">
+  <h2 class="burger">
+   Состав
+  </h2>
+  <div class="dish">
+    <h2>Традиционный чизкейк «Нью-Йорк» — это классика, которая держится на трех «китах»: плотной основе, нежнейшей начинке и безупречной текстуре.</h2>
+<img src="чизкейк.png" alt="">
+</div>
+<h2 class="rebri">Основа</h2>
+<h2>В зависимости от рецепта это может быть:</h2>
+<h2>Из готового печенья</h2>
+<p>Классика — измельченное печенье (например, «Юбилейное» или Грэм), смешанное с растопленным сливочным маслом. Это дает идеальную хрустящую корочку.</p>
+<h2 >Песочное тесто</h2>
+<p>Выпекается с нуля из муки, масла и сахара для более плотной структуры.</p>
+<h2>Бисквитная подложка</h2>
+<p>Тонкий слой классического бисквита (используется редко, для легких вариаций).</p>
+<p></p>
+<h2 class="rebri">Начинка</h2>
+<h2>Сливочный сыр</h2>
+<p>Главный секрет — использовать только жирный творожный сыр. Он не должен заменяться обычным творогом, чтобы начинка не превратилась в запеканку.</p>
+<h2>Сахар и ваниль</h2>
+<p>Обычный белый сахар и натуральный экстракт ванили, которые создают тот самый узнаваемый нежный вкус.</p>
+<h2>Яйца</h2>
+<p>Добавляются по одному. Они связывают сырную массу и делают её плотной, но воздушной при выпекании.</p>
+<h2>Жирные сливки или сметана</h2>
+<p>Небольшое количество жирных сливок (от 33%) делает текстуру чизкейка максимально шелковистой и кремовой.</p>
+<p></p>
+<h2 class="rebri">Специи</h2>
+<p>Без них чизкейк — просто сладкая сырная масса</p>
+<h2>Лимонный сок и цедра</h2>
+<p> Самый важный ингредиент для баланса жирности и придания легкой свежей кислинки.</p>
+<h2>Экстракт ванили</h2>
+<p>Отвечает за глубокий кондитерский аромат.</p>
+<h2>Соль</h2>
+<p>Маленькая щепотка для усиления сливочного вкуса сыра.</p>
+<h2 class="rebri">Разновидность</h2>
+<h2>Пирог может быть классическим</h2>
+<p>(чистый сливочный вкус)</p>
+<h2>с ягодным топингом</h2>
+<p>(клубничный или малиновый соус сверху)</p>
+<h2> карамелью и орехами</h2>
+<p>(для более сладкого, насыщенного вкуса)</p>
+<h2>Если стало интересно какие есть еще разновидности, то тебе в раздел "Виды"!</h2>
+
+
+
+
+
+  
+</section>
+<section id="dish2">
+<h2 class="rebri">История</h2>
+<div class="dish">
+<h2>Древние корни</h2>
+<p>Первые творожные пироги пекли ещё в Древней Греции. Этим сытным десертом кормили атлетов на первых Олимпийских играх для поднятия сил. Позже римляне переняли рецепт и завезли его в Европу.</p>
+<h2>Случайное изобретение (1872)</h2>
+<p>В XIX веке рецепт попал в США. В 1872 году американский молочник Уильям Лоуренс пытался повторить французский сыр, но случайно превысил жирность. Так появился легендарный крем-чиз, ставший основой бренда «Филадельфия».</p>
+<h2>Рождение классики (1920-е)</h2>
+<p>Раньше чизкейки в США делали из обычного творога, поэтому они были сухими. Всё изменил нью-йоркский ресторатор Арнольд Рубен. Он решил полностью убрать творог и заменить его жирным сливочным сыром. Десерт получился настолько плотным, гладким и кремовым, что мгновенно стал визитной карточкой города  Нью-Йорк.</p>
+<a href="арнольд.html"><img src="https://restaurant-ingthroughhistory.com/wp-content/uploads/2012/03/arnoldreuben1946.jpg" alt="арнолд"></a>
+<p>Арнольд Рубен</p>
+<h2>чтобы узнать больше об Арнольде Рубене нажми на него ＼(°O°)／</h2>
+</div>
+</section>
+
+
+<section id="dish3">
+<div class="dish">
+<h2 class="rebri">Виды</h2>
+<h2>Классический чизкейк «Нью-Йорк» имеет один строгий каноничный рецепт, но кондитеры по всему миру создали множество его вариаций, добавляя новые вкусы и топпинги. В основе каждого из них все равно остается та самая плотная, запеченная сливочная основа.</h2>
+
+<h2>Ягодные и фруктовые</h2>
+<h2>(самые популярные)</h2>
+<h2>Клубничный / Малиновый</h2>
+<img src="малиновый.png" alt="">
+<p>Классическая сырная основа поливается густым ягодным соусом (кули) или украшается свежими ягодами и желе. Кислинка ягод идеально балансирует жирность сыра.</p>
+<h2>Лимонный</h2>
+<img src="лимон.png" alt="">
+<p>В сырную массу добавляют лимонный сок и цедру, что придает десерту освежающий цитрусовый аромат и легкую текстуру.</p>
+<h2>Шоколадные и ореховые</h2>
+<h2>Шоколадный</h2>
+<img src="шоколад.png" alt="">
+<p>Какао или растопленный шоколад подмешивают прямо в сырную начинку. Песочную основу для такого торта часто делают из темного шоколадного печенья вроде Oreo.</p>
+<h2>Карамельно-ореховый</h2>
+<h2>(Пекан)</h2>
+<img src="орехи.png" alt="">
+<p>Готовый пирог заливают тягучей домашней карамелью и щедро посыпают обжаренными орехами пекан или грецкими орехами.</p>
+<h2>Современные вкусовые тренды</h2>
+<h2>Соленая карамель</h2>
+<img src="кара мелнь.png" alt="">
+<p>Один из главных хитов кофейных карт. Контраст сладкого крема и солоноватого топпинга раскрывает вкус сыра с новой стороны.</p>
+<h2>
+    Тыквенный 
+</h2>
+<h2>(осенний)</h2>
+<img src="тыква.png" alt="">
+<p>В начинку добавляют пюре запеченной тыквы, корицу, мускатный орех и имбирь. Очень популярен в США во время Хэллоуина и Дня благодарения.</p>
+<h2>По типу основы</h2>
+<h2>Классический</h2>
+<img src="класика.png" alt="">
+<p>Подложка делается только на дне формы.</p>
+<h2>С бортиками</h2>
+<img src="аборты.png" alt="">
+<p>Песочная крошка выкладывается не только на дно, но и плотно утрамбовывается по краям, формируя высокую «чашу» для сырного крема.</p>
+</div>
+</section>
+
+<section id="dish4">
+    <div class="dish">
+        <h2 class="rebri">Интересные факты</h2>
+<h2>Он гораздо старше, чем кажется</h2>
+<p>первый прообраз десерта подавали атлетам на самых первых Олимпийских играх в 776 году до нашей эры (в Греции) как мощный источник энергии.</p>
+<h2>Кулинарные рекорды</h2>
+<h2>Самый дорогой</h2>
+<p>в Книгу рекордов Гиннесса попал чизкейк за 4595 долларов. Кондитер Раффаэле Ронка приготовил его с добавлением белых трюфелей, премиального коньяка и съедобного золота.</p>
+<h2>Самый гигантский</h2>
+<p>в 2013 году в Нью-Йорке испекли чизкейк весом 3153 килограмма. На его создание ушло более двух тонн сливочного сыра.</p>
+<h2>Это вообще не пирог</h2>
+<p>С точки зрения кулинарии: чизкейк технически считается тартом (из-за песочной основы) или пирогом-запеканкой (custard pie), так как начинка стабилизируется за счет запекания яиц.</p>
+<h2>Сырный фанатизм</h2>
+<h2>Праздник</h2>
+<p>в США 30 июля официально отмечают Национальный день чизкейка. В этот день кондитерские устраивают грандиозные распродажи.</p>
+<h2>На выбор</h2>
+<p>знаменитая американская сеть ресторанов The Cheesecake Factory предлагает в своем меню более 30 различных вкусов этого десерта одновременно.</p>
+    </div>
+</section>
+<script>
+  
+  function showSection(id, btnElement) {
+    // Переключение секций
+    const sections = document.querySelectorAll('section');
+    sections.forEach(section => {
+      section.classList.remove('active');
+      if (section.id === id) {
+        section.classList.add('active');
+      }
+    });
+    
+    // Переключение кнопок
+    const buttons = document.querySelectorAll('nav button');
+    buttons.forEach(button => button.classList.remove('active'));
+    
+    if(btnElement) {
+      btnElement.classList.add('active');
+      // Авто-скролл кнопки в центр при нажатии
+      btnElement.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+    }
+  }
+
+</script>
+<footer>
+  &copy; <span id="year"></span> gromoWW
+</footer>
+</body>
+</html>
